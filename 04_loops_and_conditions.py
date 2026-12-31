@@ -1,4 +1,3 @@
-# AI-generated practice example
 days_late = [0, 3, 1, 0, 6]
 total_fine = 0
 for days in days_late:
