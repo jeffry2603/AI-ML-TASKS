@@ -1,4 +1,3 @@
-# AI-generated practice example
 def show_loan(*titles, **details):
     print("Books borrowed", len(titles))
     for title in titles:
