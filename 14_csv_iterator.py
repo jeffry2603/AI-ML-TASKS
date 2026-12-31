@@ -8,3 +8,4 @@ print("First record", next(records))
 for row in records:
     print("Next record", row)
 print("Finished", next(records, None))
+//
