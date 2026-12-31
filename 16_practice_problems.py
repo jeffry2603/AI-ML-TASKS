@@ -1,4 +1,3 @@
-# AI-generated practice example
 word = "bookkeeper"
 for letter in word:
     if word.count(letter) == 1:
