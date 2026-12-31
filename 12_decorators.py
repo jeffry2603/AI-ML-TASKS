@@ -1,4 +1,3 @@
-# AI-generated practice example
 from functools import wraps
 
 
