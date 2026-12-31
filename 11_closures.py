@@ -1,4 +1,3 @@
-# AI-generated practice example
 def make_fine(rate):
     def calculate(days):
         return rate * days
