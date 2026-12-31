@@ -1,4 +1,3 @@
-# AI-generated practice example
 from datetime import date
 
 dates = [date(2026, 12, day) for day in range(1, 31)]
