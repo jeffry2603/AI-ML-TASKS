@@ -1,4 +1,3 @@
-# AI-generated practice example
 import keyword
 
 print(len(keyword.kwlist), keyword.kwlist)
