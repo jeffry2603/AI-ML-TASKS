@@ -1,4 +1,3 @@
-# AI-generated practice example
 rows = ["  sky atlas ", "", None, "SKY ATLAS", "  river birds  "]
 titles = []
 for row in rows:
