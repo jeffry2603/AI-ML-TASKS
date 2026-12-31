@@ -1,4 +1,3 @@
-# AI-generated practice example
 branch = "West Gate"  # Global
 
 
