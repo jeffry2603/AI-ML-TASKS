@@ -1,4 +1,3 @@
-# AI-generated practice example
 heading = "  local history  ".strip()
 ratings = [4, 5, 3]
 ratings.append(5)
