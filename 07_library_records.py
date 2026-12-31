@@ -1,4 +1,3 @@
-# AI-generated practice example
 branch = "Lake Road"
 opening_hours = (9, 18)
 catalogue = {"Poetry": 4, "Science": 2}
