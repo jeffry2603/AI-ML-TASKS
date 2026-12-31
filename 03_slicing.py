@@ -1,4 +1,3 @@
-# AI-generated practice example
 book_code = "ART-0482"
 chapters = ["Maps", "Colour", "Lines", "Light", "Space"]
 shelves = ("A", "B", "C", "D")
