@@ -1,4 +1,3 @@
-# AI-generated practice example
 from copy import deepcopy
 
 shelves = [["Atlas"], ["Poems"]]
