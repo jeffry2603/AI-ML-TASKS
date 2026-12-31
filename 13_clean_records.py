@@ -7,3 +7,4 @@ for row in rows:
     if title and title not in titles:
         titles.append(title)
 print(titles)
+//
