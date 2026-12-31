@@ -1,5 +1,4 @@
-# AI-generated practice example
-# A default of [] would share one list between calls.
+
 def borrow(title, books=None):
     if books is None:
         books = []
